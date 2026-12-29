@@ -1,0 +1,18 @@
+# Speed Demon II car config. Read on every push.
+
+# Who writes the code here. An AI agent that writes code in this repository must be in the list.
+# Several agents? List them all, each once, main one first. The first goes on your car's doors, the next two on the roof.
+#   ai_agent: [claude-code, codex]
+# Ids: claude-code, codex, chatgpt, gemini-cli, copilot, cursor, windsurf, cline, amp, devin, jules, grok, opencode
+# and more. An agent without an id: "other: its name". No AI agent: human.
+ai_agent: [human]
+
+# Partner tools you used, for the "Best use of" awards. Optional.
+#   tools: [solari, maruka]
+tools: []
+
+# The text on your windshield: up to 24 characters, ASCII only. Without it, your car shows the repository name.
+# Fonts: block, script, stencil, pixel.
+# windshield:
+#   text: "SLOW AND STEADY"
+#   font: stencil

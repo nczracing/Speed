@@ -1,0 +1,15 @@
+# race data and build output
+data/
+.out/
+out/
+
+# secrets stay on your computer
+.env
+.env.*
+
+# editors and systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
